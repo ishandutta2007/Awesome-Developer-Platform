@@ -3,7 +3,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Developer-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Developer-Platform?style=flat-square" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Developer-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Developer-Platform?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Developer-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -54,90 +54,90 @@ The broader Platform-as-a-Service (PaaS) and developer platform ecosystem is val
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Supabase (Self-Hosted Stack)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase (Self-Hosted Stack)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Complete open-source Backend-as-a-Service combining PostgreSQL, PostgREST, GoTrue auth, Realtime engine, Storage API, and Supabase Studio via Docker or Kubernetes.
 
-- **[Deno](https://github.com/denoland/deno)** [![GitHub stars](https://img.shields.io/github/stars/denoland/deno?style=social&color=white)](https://github.com/denoland/deno/stargazers)  
+- **[Deno](https://github.com/denoland/deno)** [![GitHub_Stars](https://img.shields.io/github/stars/denoland/deno?style=social&color=white)](https://github.com/denoland/deno/stargazers)  
   Modern, secure open-source JavaScript and TypeScript runtime featuring built-in tooling, web-standard APIs, and self-hostable edge serverless execution.
 
-- **[Hoppscotch](https://github.com/hoppscotch/hoppscotch)** [![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=social&color=white)](https://github.com/hoppscotch/hoppscotch/stargazers)  
+- **[Hoppscotch](https://github.com/hoppscotch/hoppscotch)** [![GitHub_Stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=social&color=white)](https://github.com/hoppscotch/hoppscotch/stargazers)  
   Lightweight, open-source API development suite providing a sleek web and desktop interface for testing REST, GraphQL, WebSocket, SSE, and MQTT endpoints.
 
-- **[Coolify](https://github.com/coollabsio/coolify)** [![GitHub stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
+- **[Coolify](https://github.com/coollabsio/coolify)** [![GitHub_Stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
   Open-source, self-hostable Heroku, Netlify, and Vercel alternative enabling automatic Git deployments, SSL certificates, databases, and Docker services on any VPS.
 
-- **[LocalStack](https://github.com/localstack/localstack)** [![GitHub stars](https://img.shields.io/github/stars/localstack/localstack?style=social&color=white)](https://github.com/localstack/localstack/stargazers)  
+- **[LocalStack](https://github.com/localstack/localstack)** [![GitHub_Stars](https://img.shields.io/github/stars/localstack/localstack?style=social&color=white)](https://github.com/localstack/localstack/stargazers)  
   Open-source cloud service emulator providing a fully functional local AWS environment for offline development and testing.
 
-- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub_Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Single-binary open-source backend written in Go bundling an embedded SQLite database, real-time subscriptions, user auth, file storage, and an admin UI.
 
-- **[Gitea](https://github.com/go-gitea/gitea)** [![GitHub stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
+- **[Gitea](https://github.com/go-gitea/gitea)** [![GitHub_Stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
   Fast, painless, self-hosted all-in-one software development service written in Go offering Git hosting, code review, issue tracking, and built-in CI/CD pipelines.
 
-- **[Appwrite](https://github.com/appwrite/appwrite)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
+- **[Appwrite](https://github.com/appwrite/appwrite)** [![GitHub_Stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
   End-to-end open-source Backend-as-a-Service platform offering databases, OAuth/SSO authentication, blob storage, serverless functions, and real-time events.
 
-- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
+- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub_Stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
   Fast, Git-friendly, offline-first open-source API client storing collections in plain-text `.bru` files on your local filesystem as an alternative to Postman.
 
-- **[Novu](https://github.com/novuhq/novu)** [![GitHub stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
+- **[Novu](https://github.com/novuhq/novu)** [![GitHub_Stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
   Open-source notification infrastructure platform unifying email, SMS, push, and in-app notifications with a developer-friendly API.
 
-- **[Dokploy](https://github.com/Dokploy/dokploy)** [![GitHub stars](https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white)](https://github.com/Dokploy/dokploy/stargazers)  
+- **[Dokploy](https://github.com/Dokploy/dokploy)** [![GitHub_Stars](https://img.shields.io/github/stars/Dokploy/dokploy?style=social&color=white)](https://github.com/Dokploy/dokploy/stargazers)  
   Modern open-source Platform-as-a-Service (PaaS) built on Docker and Traefik offering one-click app deployments, database management, and multi-server scaling.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source headless CMS and backend-as-a-service that wraps any SQL database with instant REST/GraphQL APIs, auth, and an extensible admin app.
 
-- **[Portainer](https://github.com/portainer/portainer)** [![GitHub stars](https://img.shields.io/github/stars/portainer/portainer?style=social&color=white)](https://github.com/portainer/portainer/stargazers)  
+- **[Portainer](https://github.com/portainer/portainer)** [![GitHub_Stars](https://img.shields.io/github/stars/portainer/portainer?style=social&color=white)](https://github.com/portainer/portainer/stargazers)  
   Lightweight open-source container management UI for Docker, Swarm, and Kubernetes environments, simplifying self-hosted platform operations.
 
-- **[Backstage (Spotify)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+- **[Backstage (Spotify)](https://github.com/backstage/backstage)** [![GitHub_Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   CNCF open-source framework for building Internal Developer Portals (IDPs) featuring a centralized software catalog, golden-path scaffolder templates, TechDocs, and extensible plugins.
 
-- **[Dokku](https://github.com/dokku/dokku)** [![GitHub stars](https://img.shields.io/github/stars/dokku/dokku?style=social&color=white)](https://github.com/dokku/dokku/stargazers)  
+- **[Dokku](https://github.com/dokku/dokku)** [![GitHub_Stars](https://img.shields.io/github/stars/dokku/dokku?style=social&color=white)](https://github.com/dokku/dokku/stargazers)  
   Lightweight, Docker-powered mini-Heroku PaaS supporting familiar `git push` deployments, buildpacks, and dozens of official database/cache plugins.
 
-- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
   Blazing-fast open-source GraphQL & REST API server that connects to databases and microservices with built-in role-based access control.
 
-- **[SST (Serverless Stack)](https://github.com/sst/sst)** [![GitHub stars](https://img.shields.io/github/stars/sst/sst?style=social&color=white)](https://github.com/sst/sst/stargazers)  
+- **[SST (Serverless Stack)](https://github.com/sst/sst)** [![GitHub_Stars](https://img.shields.io/github/stars/sst/sst?style=social&color=white)](https://github.com/sst/sst/stargazers)  
   Open-source framework for building full-stack serverless applications on AWS and Cloudflare with live local Lambda debugging.
 
-- **[OpenFaaS](https://github.com/openfaas/faas)** [![GitHub stars](https://img.shields.io/github/stars/openfaas/faas?style=social&color=white)](https://github.com/openfaas/faas/stargazers)  
+- **[OpenFaaS](https://github.com/openfaas/faas)** [![GitHub_Stars](https://img.shields.io/github/stars/openfaas/faas?style=social&color=white)](https://github.com/openfaas/faas/stargazers)  
   Open-source serverless functions platform making it simple to deploy event-driven functions and microservices to Kubernetes with auto-scaling and metrics.
 
-- **[Argo CD](https://github.com/argoproj/argo-cd)** [![GitHub stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
+- **[Argo CD](https://github.com/argoproj/argo-cd)** [![GitHub_Stars](https://img.shields.io/github/stars/argoproj/argo-cd?style=social&color=white)](https://github.com/argoproj/argo-cd/stargazers)  
   Declarative, GitOps continuous delivery tool for Kubernetes, widely used as the deployment backbone in Internal Developer Platforms.
 
-- **[Coder](https://github.com/coder/coder)** [![GitHub stars](https://img.shields.io/github/stars/coder/coder?style=social&color=white)](https://github.com/coder/coder/stargazers)  
+- **[Coder](https://github.com/coder/coder)** [![GitHub_Stars](https://img.shields.io/github/stars/coder/coder?style=social&color=white)](https://github.com/coder/coder/stargazers)  
   Open-source cloud development environment (CDE) platform provisioning reproducible remote workspaces on your own infrastructure via Terraform.
 
-- **[Dagger](https://github.com/dagger/dagger)** [![GitHub stars](https://img.shields.io/github/stars/dagger/dagger?style=social&color=white)](https://github.com/dagger/dagger/stargazers)  
+- **[Dagger](https://github.com/dagger/dagger)** [![GitHub_Stars](https://img.shields.io/github/stars/dagger/dagger?style=social&color=white)](https://github.com/dagger/dagger/stargazers)  
   Programmable open-source CI/CD engine allowing developers to write portable, containerized build, test, and deployment pipelines in Go, Python, or TypeScript.
 
-- **[OneDev](https://github.com/theonedev/onedev)** [![GitHub stars](https://img.shields.io/github/stars/theonedev/onedev?style=social&color=white)](https://github.com/theonedev/onedev/stargazers)  
+- **[OneDev](https://github.com/theonedev/onedev)** [![GitHub_Stars](https://img.shields.io/github/stars/theonedev/onedev?style=social&color=white)](https://github.com/theonedev/onedev/stargazers)  
   Self-hosted Git server with built-in kanban, visual CI/CD pipeline editor, symbol navigation, and code search in a single package.
 
-- **[CapRover](https://github.com/caprover/caprover)** [![GitHub stars](https://img.shields.io/github/stars/caprover/caprover?style=social&color=white)](https://github.com/caprover/caprover/stargazers)  
+- **[CapRover](https://github.com/caprover/caprover)** [![GitHub_Stars](https://img.shields.io/github/stars/caprover/caprover?style=social&color=white)](https://github.com/caprover/caprover/stargazers)  
   Easy-to-use open-source PaaS and automated web server manager turning bare-metal or cloud VMs into a scalable Heroku-like deployment platform.
 
-- **[Logto](https://github.com/logto-io/logto)** [![GitHub stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub_Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
   Open-source Auth0/Firebase Auth alternative offering OIDC/OAuth 2.1, multi-tenancy, RBAC, and pre-built sign-in UIs.
 
-- **[workerd (Cloudflare Workers Runtime)](https://github.com/cloudflare/workerd)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white)](https://github.com/cloudflare/workerd/stargazers)  
+- **[workerd (Cloudflare Workers Runtime)](https://github.com/cloudflare/workerd)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white)](https://github.com/cloudflare/workerd/stargazers)  
   Open-source JavaScript and WebAssembly serverless runtime powering Cloudflare Workers, enabling developers to self-host isolate-based edge compute anywhere.
 
-- **[Woodpecker CI](https://github.com/woodpecker-ci/woodpecker)** [![GitHub stars](https://img.shields.io/github/stars/woodpecker-ci/woodpecker?style=social&color=white)](https://github.com/woodpecker-ci/woodpecker/stargazers)  
+- **[Woodpecker CI](https://github.com/woodpecker-ci/woodpecker)** [![GitHub_Stars](https://img.shields.io/github/stars/woodpecker-ci/woodpecker?style=social&color=white)](https://github.com/woodpecker-ci/woodpecker/stargazers)  
   Simple, extensible open-source CI/CD engine executing containerized pipelines triggered by GitHub, GitLab, Forgejo, or Gitea webhooks.
 
-- **[Svix](https://github.com/svix/svix-webhooks)** [![GitHub stars](https://img.shields.io/github/stars/svix/svix-webhooks?style=social&color=white)](https://github.com/svix/svix-webhooks/stargazers)  
+- **[Svix](https://github.com/svix/svix-webhooks)** [![GitHub_Stars](https://img.shields.io/github/stars/svix/svix-webhooks?style=social&color=white)](https://github.com/svix/svix-webhooks/stargazers)  
   Open-source enterprise-grade webhooks-as-a-service platform providing reliable webhook delivery, exponential backoff retries, signature verification, and a developer debugging portal.
 
-- **[Kratix (Platform Orchestrator)](https://github.com/syntasso/kratix)** [![GitHub stars](https://img.shields.io/github/stars/syntasso/kratix?style=social&color=white)](https://github.com/syntasso/kratix/stargazers)  
+- **[Kratix (Platform Orchestrator)](https://github.com/syntasso/kratix)** [![GitHub_Stars](https://img.shields.io/github/stars/syntasso/kratix?style=social&color=white)](https://github.com/syntasso/kratix/stargazers)  
   Open-source platform engineering framework enabling teams to build composable, self-service "as-a-Service" developer platforms on top of Kubernetes.
 
 **Frameworks for building custom systems**: Combine **Gitea** (Git hosting and CI/CD), **Backstage** (Internal Developer Portal and service catalog), **Coolify** or **Dokploy** (self-hosted PaaS and preview deployments), **Supabase** or **Appwrite** (Backend-as-a-Service), and **Bruno + Svix** (Git-native API testing and webhook infrastructure) for a complete, 100% open-source Developer Platform.
