@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The broader Platform-as-a-Service (PaaS) and developer platform ecosystem is valued at roughly **$115B–$160B** (2025–2026), with Internal Developer Platforms (IDPs) alone accounting for **$7.3B–$10.4B** and growing at ~21%–24% CAGR. Market structure varies by layer: cloud PaaS is **heavily concentrated** among hyperscalers (AWS, Microsoft Azure, Google Cloud), whereas the IDP and developer tooling layer is **moderately fragmented** (the top five vendors hold under 40% share) due to open-source frameworks like Backstage and specialized SaaS point solutions.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit Developer Platform](https://intuit.com)**  
-
-  Comprehensive developer ecosystem providing REST APIs, SDKs, sandbox environments, OAuth 2.0 authentication, and an app marketplace for building integrations with QuickBooks and Intuit financial products.
-
-
-
-- **[GitHub](https://github.com)**  
-
-  World's leading cloud software development platform uniting Git repository hosting, pull requests, GitHub Actions CI/CD, GitHub Copilot AI coding, Codespaces, and package registries.
-
-
-
-- **[GitLab (SaaS / Enterprise)](https://gitlab.com)**  
-
-  Unified DevSecOps platform combining source code management, built-in CI/CD pipelines, container registries, security scanning, and issue tracking in a single application.
-
-
-
-- **[Vercel](https://vercel.com)**  
-
-  Frontend cloud and developer experience platform offering instant Git-triggered preview deployments, global edge caching, serverless functions, and AI SDK integrations.
-
-
-
-- **[Twilio](https://twilio.com)**  
-
-  Cloud communications developer platform offering programmable APIs and serverless runtimes for SMS, voice, video, WhatsApp, email (SendGrid), and customer authentication.
-
-
-
-- **[Stripe Developers](https://stripe.com)**  
-
-  Industry-benchmark financial infrastructure and API platform for developers featuring interactive API docs, webhooks, Stripe CLI local testing, Workbench debugging, and multi-language SDKs.
-
-
-
-- **[Supabase](https://supabase.com)**  
-
-  Cloud Postgres developer platform delivering instant REST/GraphQL APIs, authentication, real-time subscriptions, file storage, pgvector, and Deno Edge Functions.
-
-
-
-- **[Firebase (Google Cloud)](https://google.com)**  
-
-  End-to-end mobile and web application development platform providing Cloud Firestore, Authentication, Cloud Functions, Hosting, Crashlytics, and Remote Config.
-
-
-
-- **[Cloudflare Workers & Pages](https://cloudflare.com)**  
-
-  Serverless edge computing platform running V8 isolates across hundreds of global cities with zero cold starts, D1 SQL databases, R2 object storage, and KV stores.
-
-
-
-- **[Postman](https://postman.com)**  
-
-  Collaborative cloud API development platform uniting API design, automated testing, mock servers, shared team workspaces, and public API networks.
+| Platform | Description | Company Size (Revenue / Valuation) | Pricing | Free Tier Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Firebase (Google Cloud)](https://google.com)** | End-to-end mobile and web application development platform providing Cloud Firestore, Authentication, Cloud Functions, Hosting, Crashlytics, and Remote Config. | ~$58.7B FY25 revenue ($70B+ run rate, Google Cloud segment) | Spark Plan: $0; Blaze Plan: Pay-as-you-go starting at ~$0.03 per 100K Firestore reads, ~$0.15/GiB storage, ~$0.15/GB hosting transfer | Spark (Free forever, no card): 50K reads/day, 20K writes/day, 20K deletes/day, 1 GiB Firestore, 50K Auth MAUs, 10 GB hosting, 360 MB/day transfer |
+| **[Intuit Developer Platform](https://intuit.com)** | Comprehensive developer ecosystem providing REST APIs, SDKs, sandbox environments, OAuth 2.0 authentication, and an app marketplace for building integrations with QuickBooks and Intuit financial products. | $21.45B FY26 revenue (~$72B–$74B market cap) | Builder Tier: $0/mo; Paid tiers (e.g., Silver) start at ~$300/mo | Builder (Free forever, no card): Unlimited Core (write) API calls, up to 500,000 CorePlus (read) API calls/month, free sandbox companies |
+| **[Stripe Developers](https://stripe.com)** | Industry-benchmark financial infrastructure and API platform for developers featuring interactive API docs, webhooks, Stripe CLI local testing, Workbench debugging, and multi-language SDKs. | ~$6.8B est. FY25 revenue ($159B+ valuation) | $0/mo base; 2.9% + $0.30 per successful US card transaction (1.5% + 20p in UK) | Free forever to set up with $0 monthly fee; unlimited free Test Mode / Sandbox transactions and webhooks |
+| **[Twilio](https://twilio.com)** | Cloud communications developer platform offering programmable APIs and serverless runtimes for SMS, voice, video, WhatsApp, email (SendGrid), and customer authentication. | $5.83B TTM revenue (~$25B–$31B market cap) | Starts at $0.0083/SMS message (US) + $1.15/mo for local phone number | 30-day free trial (no card required): 100 free SMS/WhatsApp messages and 1 free trial phone number (verified numbers only) |
+| **[Cloudflare Workers & Pages](https://cloudflare.com)** | Serverless edge computing platform running V8 isolates across hundreds of global cities with zero cold starts, D1 SQL databases, R2 object storage, and KV stores. | ~$2.99B FY26E revenue (~$110B–$125B market cap) | Workers Paid starts at $5/mo (includes 10M requests & 30M CPU ms/mo; $0.30 per extra 1M requests) | Free forever: Unlimited static bandwidth, 500 builds/mo, 100K Workers requests/day, 10ms CPU time/invocation, 128 MB memory |
+| **[GitHub](https://github.com)** | World's leading cloud software development platform uniting Git repository hosting, pull requests, GitHub Actions CI/CD, GitHub Copilot AI coding, Codespaces, and package registries. | $2B+ ARR (Microsoft subsidiary) | Team: $4/user/mo; Enterprise: $21/user/mo | Free forever: Unlimited public & private repos, 2,000 Actions minutes/mo (private), 500 MB Packages storage |
+| **[GitLab (SaaS / Enterprise)](https://gitlab.com)** | Unified DevSecOps platform combining source code management, built-in CI/CD pipelines, container registries, security scanning, and issue tracking in a single application. | $955.2M FY26 revenue (~$8.0B market cap) | Premium: $29/user/mo (billed annually); Ultimate: Custom | Free forever: Up to 5 users per private top-level group, 3 top-level groups, 400 CI/CD minutes/mo, 10 GiB storage/project |
+| **[Vercel](https://vercel.com)** | Frontend cloud and developer experience platform offering instant Git-triggered preview deployments, global edge caching, serverless functions, and AI SDK integrations. | ~$700M est. annualized revenue ($9.3B valuation) | Pro: $20/user/mo (includes $20 monthly usage credit & 1 TB Fast Data Transfer) | Hobby (Free forever, non-commercial): 200 projects, 100 deployments/day, 100 GB bandwidth, 1M CDN requests, 4 CPU-hours |
+| **[Postman](https://postman.com)** | Collaborative cloud API development platform uniting API design, automated testing, mock servers, shared team workspaces, and public API networks. | ~$270M–$313M est. ARR ($2.15B–$5.6B valuation) | Solo: $9/mo; Team: $19/user/mo; Enterprise: $49/user/mo (billed annually) | Free forever (1 user): Unlimited collection runs & mock servers, 1,000 API monitoring requests/mo, 50–100 AI credits/mo, up to 5 integrations |
+| **[Supabase](https://supabase.com)** | Cloud Postgres developer platform delivering instant REST/GraphQL APIs, authentication, real-time subscriptions, file storage, pgvector, and Deno Edge Functions. | ~$170M est. ARR ($10.5B–$11B valuation) | Pro: $25/mo per org (includes $10 compute credit); Team: $599/mo | Free forever: 2 active projects, 500 MB database/project, 50,000 Auth MAUs, 1 GB file storage, 5 GB egress (pauses after 1 week of inactivity) |
 
 
 
